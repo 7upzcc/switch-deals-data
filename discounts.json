@@ -1,6 +1,6 @@
 {
   "source": "https://store.nintendo.com.hk/digital-games/current-offers?platform=switch",
-  "scraped_at": "2026-12-17T04:54:37.733714",
+  "scraped_at": "2026-12-17T12:31:53.796847",
   "total": 120,
   "games": [
     {
@@ -11,7 +11,7 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000012963",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/c/5/c54b2f3d57ca5759d5f7775f3054fd208b47839345c8fb82aabfbbdffa657683_1785762686.jpg",
       "page": 1,
-      "scraped_at": "2026-12-17T04:53:31.826910"
+      "scraped_at": "2026-12-17T12:30:50.137874"
     },
     {
       "name": "《生化奇兵：傳承合輯》",
@@ -21,17 +21,7 @@
       "url": "https://ec.nintendo.com/HK/zh/bundles/70070000041274",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/6/e/6eaa6d1bb83cc1b58f6c92afecd299afeb3524ea1b6d40496ed7dd9dcd34bad5_1796925744.jpg",
       "page": 1,
-      "scraped_at": "2026-12-17T04:53:31.845527"
-    },
-    {
-      "name": "Phoenix Wright: Ace Attorney Trilogy(逆轉裁判123成步堂精選集)",
-      "current_price": "HKD 57",
-      "original_price": "HKD 228",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000015845",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/a/4/a4f21c4638201d9b2037c0e3ead4e90a2f64b6f7af5a6909316daad44b3224b7_1785773985.jpg",
-      "page": 1,
-      "scraped_at": "2026-12-17T04:53:31.894793"
+      "scraped_at": "2026-12-17T12:30:50.155949"
     },
     {
       "name": "Overcooked! All You Can Eat",
@@ -41,7 +31,17 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000037361",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/8/0866595c6b86c2bcc0aad520e047769ba42e4a2300f3aea7f6bd23b3ecc1e70e_1785867336.jpg",
       "page": 1,
-      "scraped_at": "2026-12-17T04:53:31.914439"
+      "scraped_at": "2026-12-17T12:30:50.202804"
+    },
+    {
+      "name": "Phoenix Wright: Ace Attorney Trilogy(逆轉裁判123成步堂精選集)",
+      "current_price": "HKD 57",
+      "original_price": "HKD 228",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000015845",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/a/4/a4f21c4638201d9b2037c0e3ead4e90a2f64b6f7af5a6909316daad44b3224b7_1785773985.jpg",
+      "page": 1,
+      "scraped_at": "2026-12-17T12:30:50.221468"
     },
     {
       "name": "霍格華茲的傳承 Hogwarts Legacy",
@@ -51,17 +51,7 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000062280",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/f/0fdc29d5fe5224e90baa832a8709a1b3d8766110229048fc54ce5d386a2b5835_1785989453.jpg",
       "page": 1,
-      "scraped_at": "2026-12-17T04:53:31.932162"
-    },
-    {
-      "name": "哆啦A夢 牧場物語",
-      "current_price": "HKD 39",
-      "original_price": "HKD 419",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000019943",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/c/0/c05b6b74e62a17b53f79048e5c63a9a7093294c6f7249c85012f0f95b18b3572_1785787521.jpg",
-      "page": 1,
-      "scraped_at": "2026-12-17T04:53:31.947915"
+      "scraped_at": "2026-12-17T12:30:50.237312"
     },
     {
       "name": "Resident Evil 6",
@@ -71,17 +61,17 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000015879",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/c/7/c7662b39186ab54fecb71774f025b2a04ac4418cd051962747fc0098f2b4a918_1785773968.jpg",
       "page": 1,
-      "scraped_at": "2026-12-17T04:53:31.963010"
+      "scraped_at": "2026-12-17T12:30:50.253044"
     },
     {
-      "name": "太鼓之達人 咚咚雷音祭",
-      "current_price": "HKD 98",
-      "original_price": "HKD 399",
+      "name": "哆啦A夢 牧場物語",
+      "current_price": "HKD 39",
+      "original_price": "HKD 419",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000035483",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/9/f9cca351bf31f5e5a1e3449b3a5de5bd04919d72621b0c114605a8fe701b3b0d_1797350552.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000019943",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/c/0/c05b6b74e62a17b53f79048e5c63a9a7093294c6f7249c85012f0f95b18b3572_1785787521.jpg",
       "page": 1,
-      "scraped_at": "2026-12-17T04:53:31.980425"
+      "scraped_at": "2026-12-17T12:30:50.268247"
     },
     {
       "name": "饑荒聯機版",
@@ -91,7 +81,17 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000060782",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/d/f/dfcd48871cbc02020ecbe55a4becee826c2cd17503caddd1351677a7e6740147_1785971529.jpg",
       "page": 1,
-      "scraped_at": "2026-12-17T04:53:31.997328"
+      "scraped_at": "2026-12-17T12:30:50.285784"
+    },
+    {
+      "name": "太鼓之達人 咚咚雷音祭",
+      "current_price": "HKD 98",
+      "original_price": "HKD 399",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000035483",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/9/f9cca351bf31f5e5a1e3449b3a5de5bd04919d72621b0c114605a8fe701b3b0d_1797350552.jpg",
+      "page": 1,
+      "scraped_at": "2026-12-17T12:30:50.301996"
     },
     {
       "name": "GT Racing Pro",
@@ -101,7 +101,7 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000125844",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/6/06eed53b35c1e8017a41f2a447fe38fb97a7fd81fd4c8950ea2e96873caccb74_1795018555.jpg",
       "page": 1,
-      "scraped_at": "2026-12-17T04:53:32.013212"
+      "scraped_at": "2026-12-17T12:30:50.317215"
     },
     {
       "name": "Moving Out & Moving Out 2 Bundle",
@@ -111,7 +111,17 @@
       "url": "https://ec.nintendo.com/HK/zh/bundles/70070000017918",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/c/d/cd7519aeb4925a8315b5d1950ebb07284813005cc4fb7c5ecb9338ab90d45784_1786346011.jpg",
       "page": 1,
-      "scraped_at": "2026-12-17T04:53:32.036358"
+      "scraped_at": "2026-12-17T12:30:50.338345"
+    },
+    {
+      "name": "resident evil 4",
+      "current_price": "HKD 39",
+      "original_price": "HKD 156",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000012857",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/4/f4d4fd20c956621c4a342a8cade2e366f0e3cd43765bb52eccd0fea32b1606ce_1785762574.jpg",
+      "page": 1,
+      "scraped_at": "2026-12-17T12:30:50.355012"
     },
     {
       "name": "15合1家庭遊戲超值合輯",
@@ -120,8 +130,8 @@
       "discount": "",
       "url": "https://ec.nintendo.com/HK/zh/bundles/70070000029408",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/2/82b6adc08aec8817a05635935e28cd77aa82a82e784a43aa32bb81565db6437e_1786385027.jpg",
-      "page": 1,
-      "scraped_at": "2026-12-17T04:53:32.053202"
+      "page": 2,
+      "scraped_at": "2026-12-17T12:30:56.194698"
     },
     {
       "name": "Grand Theft Auto：三部曲 – 最終版",
@@ -131,17 +141,7 @@
       "url": "https://ec.nintendo.com/HK/zh/bundles/70070000013216",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/5/05298f2186ad985b8d943597e8fb3df4ad0c79363f7b290ecc38816036f2a49a_1786335265.jpg",
       "page": 2,
-      "scraped_at": "2026-12-17T04:53:38.297105"
-    },
-    {
-      "name": "resident evil 4",
-      "current_price": "HKD 39",
-      "original_price": "HKD 156",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000012857",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/4/f4d4fd20c956621c4a342a8cade2e366f0e3cd43765bb52eccd0fea32b1606ce_1785762574.jpg",
-      "page": 2,
-      "scraped_at": "2026-12-17T04:53:38.313103"
+      "scraped_at": "2026-12-17T12:30:56.210306"
     },
     {
       "name": "《文明帝國VI》",
@@ -151,7 +151,7 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000014595",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/1/918c0badde3aeba760e2185f382a2402248a1292322cf540fd8d098eeb292e1e_1785772894.jpg",
       "page": 2,
-      "scraped_at": "2026-12-17T04:53:38.331128"
+      "scraped_at": "2026-12-17T12:30:56.231610"
     },
     {
       "name": "Red Dead Redemption",
@@ -161,7 +161,7 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000058659",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/6/e/6ead1b0de1c6cfab80961c63ede16868804c3f87a9873ef336ce203018d600c7_1785964108.jpg",
       "page": 2,
-      "scraped_at": "2026-12-17T04:53:38.346265"
+      "scraped_at": "2026-12-17T12:30:56.246587"
     },
     {
       "name": "Overcooked! 2 - Gourmet Edition",
@@ -171,17 +171,7 @@
       "url": "https://ec.nintendo.com/HK/zh/bundles/70070000010913",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/e/0ed913093fe7309b2254a4c5b20962b02690645c3ab0f68d407bec68bdbac3e9_1786331691.jpg",
       "page": 2,
-      "scraped_at": "2026-12-17T04:53:38.359612"
-    },
-    {
-      "name": "小小夢魘2 (Little Nightmares II)",
-      "current_price": "HKD 49",
-      "original_price": "HKD 149",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000021687",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/d/6/d66bffb6a7f97e3358c393be82fe775804f998a31ff821486fb5f0bf9505eb84_1785788957.jpg",
-      "page": 2,
-      "scraped_at": "2026-12-17T04:53:38.375623"
+      "scraped_at": "2026-12-17T12:30:56.259701"
     },
     {
       "name": "Resident Evil Revelations 2",
@@ -191,17 +181,7 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000049894",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/4/5/45a131c42a6c4d0923f738d6393f034a0daca4f280e17c8f193cee151921c7d8_1785924745.jpg",
       "page": 2,
-      "scraped_at": "2026-12-17T04:53:38.390394"
-    },
-    {
-      "name": "Rubber Bandits",
-      "current_price": "HKD 10",
-      "original_price": "HKD 78",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000053646",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/3/9/398ecc38370ae2c3505684b30da4cddccec474d3514d10d509ef24947da73337_1785942909.jpg",
-      "page": 2,
-      "scraped_at": "2026-12-17T04:53:38.403859"
+      "scraped_at": "2026-12-17T12:30:56.275995"
     },
     {
       "name": "Moving Out",
@@ -211,27 +191,47 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000029910",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/7/3/7363635471c7d5a89d6770d53d6c441a539b7351f8a1758f1ff195cdc262085f_1785814105.jpg",
       "page": 2,
-      "scraped_at": "2026-12-17T04:53:38.418685"
+      "scraped_at": "2026-12-17T12:30:56.289581"
     },
     {
-      "name": "Hidden Legends",
+      "name": "茉莉花之炯 天命華燭傳",
+      "current_price": "HKD 338",
+      "original_price": "HKD 398",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000115734",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/5/f/5fa6c6fe157ec1f271a36998f575b6584a08430cc31c5656460bcb7de81297b7_1795622843.jpg",
+      "page": 2,
+      "scraped_at": "2026-12-17T12:30:56.303046"
+    },
+    {
+      "name": "小小夢魘2 (Little Nightmares II)",
+      "current_price": "HKD 49",
+      "original_price": "HKD 149",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000021687",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/d/6/d66bffb6a7f97e3358c393be82fe775804f998a31ff821486fb5f0bf9505eb84_1785788957.jpg",
+      "page": 2,
+      "scraped_at": "2026-12-17T12:30:56.318201"
+    },
+    {
+      "name": "Rubber Bandits",
       "current_price": "HKD 10",
-      "original_price": "HKD 117",
+      "original_price": "HKD 78",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000105435",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/4/242578a86fd003cbaf7e129e93222d624cc88c5d73b9e5ddfef49b88ad1caca9_1786104805.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000053646",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/3/9/398ecc38370ae2c3505684b30da4cddccec474d3514d10d509ef24947da73337_1785942909.jpg",
       "page": 2,
-      "scraped_at": "2026-12-17T04:53:38.431418"
+      "scraped_at": "2026-12-17T12:30:56.330954"
     },
     {
-      "name": "Cult of the Lamb: Unholy Edition",
-      "current_price": "HKD 78",
-      "original_price": "HKD 223",
+      "name": "Dragon's Dogma: Dark Arisen",
+      "current_price": "HKD 36",
+      "original_price": "HKD 228",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000025278",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/6/a/6a0b07d096c6374733d577ed584a3a6ddc4a500adf57160c6aeb03549f2f0dbc_1786442810.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000018691",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/1/81a1cd6787591a3cc6428afac1740f4be3da902d97fadf754acea6b88119a262_1785781153.jpg",
       "page": 2,
-      "scraped_at": "2026-12-17T04:53:38.447050"
+      "scraped_at": "2026-12-17T12:30:56.346154"
     },
     {
       "name": "Mega Man 11",
@@ -241,27 +241,7 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000011229",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/5/0/50637ae3b8fe8d88c7617d9fa10f8a13ddad1c3e3066d4342f286771c6403c5f_1785756217.jpg",
       "page": 2,
-      "scraped_at": "2026-12-17T04:53:38.462626"
-    },
-    {
-      "name": "Dragon's Dogma: Dark Arisen",
-      "current_price": "HKD 36",
-      "original_price": "HKD 228",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000018691",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/1/81a1cd6787591a3cc6428afac1740f4be3da902d97fadf754acea6b88119a262_1785781153.jpg",
-      "page": 3,
-      "scraped_at": "2026-12-17T04:53:44.829452"
-    },
-    {
-      "name": "LEGO® Star Wars™: 天行者傳奇銀河版",
-      "current_price": "HKD 62",
-      "original_price": "HKD 628",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000015456",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/2/12bbea537c1da89105a4b0314a3de883244c5b3fcbcd4b868b580eb04aacc5c9_1786341890.jpg",
-      "page": 3,
-      "scraped_at": "2026-12-17T04:53:44.843509"
+      "scraped_at": "2026-12-17T12:30:56.360906"
     },
     {
       "name": "Resident Evil 5",
@@ -271,17 +251,37 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000015875",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/d/1dd63118f51c2dffa6a1399718fab9380e7643fd2609c8350e6e66058e6f1fa6_1785774056.jpg",
       "page": 3,
-      "scraped_at": "2026-12-17T04:53:44.864630"
+      "scraped_at": "2026-12-17T12:31:05.124348"
     },
     {
-      "name": "主播女孩重度依賴 / NEEDY GIRL OVERDOSE",
-      "current_price": "HKD 54",
-      "original_price": "HKD 159",
+      "name": "LEGO® Star Wars™: 天行者傳奇銀河版",
+      "current_price": "HKD 62",
+      "original_price": "HKD 628",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000054210",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/4/04e6d97a12c8d3cec699a1c2d1e4df9c4668047c0a2cb6c26b91b5b687906475_1785943333.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000015456",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/2/12bbea537c1da89105a4b0314a3de883244c5b3fcbcd4b868b580eb04aacc5c9_1786341890.jpg",
       "page": 3,
-      "scraped_at": "2026-12-17T04:53:44.882929"
+      "scraped_at": "2026-12-17T12:31:05.138182"
+    },
+    {
+      "name": "Cult of the Lamb: Unholy Edition",
+      "current_price": "HKD 78",
+      "original_price": "HKD 223",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000025278",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/6/a/6a0b07d096c6374733d577ed584a3a6ddc4a500adf57160c6aeb03549f2f0dbc_1786442810.jpg",
+      "page": 3,
+      "scraped_at": "2026-12-17T12:31:05.158807"
+    },
+    {
+      "name": "Hidden Legends",
+      "current_price": "HKD 10",
+      "original_price": "HKD 117",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000105435",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/4/242578a86fd003cbaf7e129e93222d624cc88c5d73b9e5ddfef49b88ad1caca9_1786104805.jpg",
+      "page": 3,
+      "scraped_at": "2026-12-17T12:31:05.177655"
     },
     {
       "name": "LEGO® Marvel™超級英雄",
@@ -291,7 +291,27 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000026608",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/a/8a87b6c21c03139337dccc2b7b89c15278c52997e65bdd088e52ba7006d0e3de_1785802330.jpg",
       "page": 3,
-      "scraped_at": "2026-12-17T04:53:44.896590"
+      "scraped_at": "2026-12-17T12:31:05.191168"
+    },
+    {
+      "name": "主播女孩重度依賴 / NEEDY GIRL OVERDOSE",
+      "current_price": "HKD 54",
+      "original_price": "HKD 159",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000054210",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/4/04e6d97a12c8d3cec699a1c2d1e4df9c4668047c0a2cb6c26b91b5b687906475_1785943333.jpg",
+      "page": 3,
+      "scraped_at": "2026-12-17T12:31:05.203844"
+    },
+    {
+      "name": "我的超級現充生活 for Nintendo Switch",
+      "current_price": "HKD 61",
+      "original_price": "HKD 68",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000077561",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/8/1873e3a7899a93e879d8446ff077f3dc8ae0762e6946e46baed8ee84d99a38ce_1786040388.jpg",
+      "page": 3,
+      "scraped_at": "2026-12-17T12:31:05.217011"
     },
     {
       "name": "逆轉檢察官1&2 御劍精選集",
@@ -301,57 +321,17 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000078419",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/0/b0abeb9062bb397421d858eabb2639fbcf5cfc00407b485b3933e5008ae0b311_1786043363.jpg",
       "page": 3,
-      "scraped_at": "2026-12-17T04:53:44.909792"
+      "scraped_at": "2026-12-17T12:31:05.230461"
     },
     {
-      "name": "Disney TSUM TSUM FESTIVAL",
-      "current_price": "HKD 35",
-      "original_price": "HKD 419",
+      "name": "大穢",
+      "current_price": "HKD 340",
+      "original_price": "HKD 378",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000022756",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/6/b675f0459e7fd6296243676d53bdf5c2a65915cb0924be228afcea357f5e3cfc_1785795157.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000131039",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/3/c/3c01f1a723cf972cae0b165e5ec35a88298eb84b7a08bddb7f8e1647a74a4d56_1795623134.jpg",
       "page": 3,
-      "scraped_at": "2026-12-17T04:53:44.923615"
-    },
-    {
-      "name": "NARUTO X BORUTO 火影忍者 終極風暴羈絆",
-      "current_price": "HKD 119",
-      "original_price": "HKD 479",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000056879",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/f/9f6faed8f3ce5623e0cf33cabe263c8f12e0f36deeaad0c0820dfece4bbe7849_1785956901.jpg",
-      "page": 3,
-      "scraped_at": "2026-12-17T04:53:44.937642"
-    },
-    {
-      "name": "Shift Happens",
-      "current_price": "HKD 10",
-      "original_price": "HKD 65",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000052334",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/e/9e573a224853ee2092b3a1443d7cd6f92cb0d00d4e6422c7ea195aac156a45b0_1785932560.jpg",
-      "page": 3,
-      "scraped_at": "2026-12-17T04:53:44.950964"
-    },
-    {
-      "name": "《哆啦A夢 牧場物語 自然王國與和樂家人》數位豪華版",
-      "current_price": "HKD 95",
-      "original_price": "HKD 529",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000015153",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/1/b19bd9ce4b61b68016cf411f6cc5a33198ee96556eda96d119b5f107324a287d_1786341677.jpg",
-      "page": 3,
-      "scraped_at": "2026-12-17T04:53:44.964104"
-    },
-    {
-      "name": "Tools Up! Ultimate Edition",
-      "current_price": "HKD 45",
-      "original_price": "HKD 269",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000078127",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/9/b9773b3e97c08bf16c20b5df04eb83bd055702f70f75e24774182a1b4619f7d7_1786043052.jpg",
-      "page": 3,
-      "scraped_at": "2026-12-17T04:53:44.984390"
+      "scraped_at": "2026-12-17T12:31:05.243299"
     },
     {
       "name": "數碼寶貝物語 網路偵探 駭客追憶",
@@ -361,7 +341,37 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000018679",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/0/800271991a06a397d098bbf0251d0fd78d052d0e9a17d2e8dc851785ab3c927e_1785781165.jpg",
       "page": 3,
-      "scraped_at": "2026-12-17T04:53:44.998823"
+      "scraped_at": "2026-12-17T12:31:05.256034"
+    },
+    {
+      "name": "《哆啦A夢 牧場物語 自然王國與和樂家人》數位豪華版",
+      "current_price": "HKD 95",
+      "original_price": "HKD 529",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000015153",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/1/b19bd9ce4b61b68016cf411f6cc5a33198ee96556eda96d119b5f107324a287d_1786341677.jpg",
+      "page": 3,
+      "scraped_at": "2026-12-17T12:31:05.273069"
+    },
+    {
+      "name": "NARUTO X BORUTO 火影忍者 終極風暴羈絆",
+      "current_price": "HKD 119",
+      "original_price": "HKD 479",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000056879",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/f/9f6faed8f3ce5623e0cf33cabe263c8f12e0f36deeaad0c0820dfece4bbe7849_1785956901.jpg",
+      "page": 3,
+      "scraped_at": "2026-12-17T12:31:05.286460"
+    },
+    {
+      "name": "Disney TSUM TSUM FESTIVAL",
+      "current_price": "HKD 35",
+      "original_price": "HKD 419",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000022756",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/6/b675f0459e7fd6296243676d53bdf5c2a65915cb0924be228afcea357f5e3cfc_1785795157.jpg",
+      "page": 4,
+      "scraped_at": "2026-12-17T12:31:11.512605"
     },
     {
       "name": "Resident Evil",
@@ -371,7 +381,27 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000012853",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/7/f7f8825f8345b738c83602b4ce36c0cc2ca70d5c36075d930bc6ccb8b19f5445_1785762554.jpg",
       "page": 4,
-      "scraped_at": "2026-12-17T04:53:51.924446"
+      "scraped_at": "2026-12-17T12:31:11.525309"
+    },
+    {
+      "name": "Shift Happens",
+      "current_price": "HKD 10",
+      "original_price": "HKD 65",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000052334",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/e/9e573a224853ee2092b3a1443d7cd6f92cb0d00d4e6422c7ea195aac156a45b0_1785932560.jpg",
+      "page": 4,
+      "scraped_at": "2026-12-17T12:31:11.540030"
+    },
+    {
+      "name": "Tools Up! Ultimate Edition",
+      "current_price": "HKD 45",
+      "original_price": "HKD 269",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000078127",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/9/b9773b3e97c08bf16c20b5df04eb83bd055702f70f75e24774182a1b4619f7d7_1786043052.jpg",
+      "page": 4,
+      "scraped_at": "2026-12-17T12:31:11.553925"
     },
     {
       "name": "廖添丁 - 稀代兇賊の最期(The Legend of Tianding)",
@@ -381,87 +411,7 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000042616",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/3/6/36633bdb373f6dd6a052ca357a3dd9d11c9e6e23b63122d0273971a5d119fb76_1785888689.jpg",
       "page": 4,
-      "scraped_at": "2026-12-17T04:53:51.937047"
-    },
-    {
-      "name": "Ghost Trick: Phantom Detective",
-      "current_price": "HKD 75",
-      "original_price": "HKD 228",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000053639",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/6/6/661d5ed9129e91e45ce95570c4d5d23f31ef97e885737d3da7bb4d9289b145ba_1785942933.jpg",
-      "page": 4,
-      "scraped_at": "2026-12-17T04:53:51.951733"
-    },
-    {
-      "name": "Figment 2: Creed Valley",
-      "current_price": "HKD 10",
-      "original_price": "HKD 129",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000046997",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/3/0/303797f4a8701cac6da477fd55f5c7d98220311207f34d876cfe43581a4f8c59_1785907233.jpg",
-      "page": 4,
-      "scraped_at": "2026-12-17T04:53:51.965651"
-    },
-    {
-      "name": "失落城堡",
-      "current_price": "HKD 19",
-      "original_price": "HKD 66",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000077864",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/7/9/79065bf4f9fab7ba6fc81e1cb4746f87ae45838ac22b216a6b205b390fb3af88_1786040622.jpg",
-      "page": 4,
-      "scraped_at": "2026-12-17T04:53:51.978808"
-    },
-    {
-      "name": "THE KING OF FIGHTERS XIII GLOBAL MATCH",
-      "current_price": "HKD 90",
-      "original_price": "HKD 180",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000062313",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/c/1c964bb8c8be8d0999cf6a490ae1d2d4149cc37e11f19a3cfc824c21a9e86d93_1785989485.jpg",
-      "page": 4,
-      "scraped_at": "2026-12-17T04:53:51.992645"
-    },
-    {
-      "name": "逆轉裁判123+456精選集",
-      "current_price": "HKD 229",
-      "original_price": "HKD 458",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000021720",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/3/f/3fbf55b3bfe15f319adf538bad87e1a878564d457870cbce0c5c6fa4d48baae1_1786360286.jpg",
-      "page": 4,
-      "scraped_at": "2026-12-17T04:53:52.009700"
-    },
-    {
-      "name": "三國志13 with 威力加強版",
-      "current_price": "HKD 171",
-      "original_price": "HKD 428",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000009301",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/d/3/d337ac6bd3f7ce299874cb9893583520a9081bee54d75e97d27a0588a04c80d5_1786331443.jpg",
-      "page": 4,
-      "scraped_at": "2026-12-17T04:53:52.022730"
-    },
-    {
-      "name": "Moving Out 2 - Deluxe Edition",
-      "current_price": "HKD 51",
-      "original_price": "HKD 255",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000019467",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/d/c/dc5a6b1c57a73d4234d85810f6c04351bd8c2d418be05756253494011f146a92_1786353288.jpg",
-      "page": 4,
-      "scraped_at": "2026-12-17T04:53:52.038620"
-    },
-    {
-      "name": "Doki Doki Literature Club Plus!《心跳文學社Plus！》",
-      "current_price": "HKD 62",
-      "original_price": "HKD 89",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000043527",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/c/9/c9f19d077bc9bfb010ce6c729219e19f46f7768a0f7d886b0e684c74b68ff771_1785898871.jpg",
-      "page": 4,
-      "scraped_at": "2026-12-17T04:53:52.055000"
+      "scraped_at": "2026-12-17T12:31:11.567330"
     },
     {
       "name": "ONE PIECE 海賊無雙4 數位終極版",
@@ -471,17 +421,77 @@
       "url": "https://ec.nintendo.com/HK/zh/bundles/70070000031733",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/e/2/e2f6af1da0583b20643c0a2bbdcd20a69ae3388b890f515e608307e32396e5da_1786389308.jpg",
       "page": 4,
-      "scraped_at": "2026-12-17T04:53:52.070371"
+      "scraped_at": "2026-12-17T12:31:11.580943"
     },
     {
-      "name": "Capcom Arcade Stadium Bundle",
-      "current_price": "HKD 78",
-      "original_price": "HKD 312",
+      "name": "Ghost Trick: Phantom Detective",
+      "current_price": "HKD 75",
+      "original_price": "HKD 228",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000011575",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/2/020b39c909b15547d08f08511e3034f03c32c7fea8758c0a32f1c43bc087b5fc_1786334726.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000053639",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/6/6/661d5ed9129e91e45ce95570c4d5d23f31ef97e885737d3da7bb4d9289b145ba_1785942933.jpg",
       "page": 4,
-      "scraped_at": "2026-12-17T04:53:52.083632"
+      "scraped_at": "2026-12-17T12:31:11.593734"
+    },
+    {
+      "name": "Figment 2: Creed Valley",
+      "current_price": "HKD 10",
+      "original_price": "HKD 129",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000046997",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/3/0/303797f4a8701cac6da477fd55f5c7d98220311207f34d876cfe43581a4f8c59_1785907233.jpg",
+      "page": 4,
+      "scraped_at": "2026-12-17T12:31:11.606966"
+    },
+    {
+      "name": "Trombone Champ",
+      "current_price": "HKD 26",
+      "original_price": "HKD 76",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000065992",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/f/9f86ca2e88e1daf4c4c0b54b03c3306d2fc47f0162c3f4ccd7f03975264a4bf8_1786007360.jpg",
+      "page": 4,
+      "scraped_at": "2026-12-17T12:31:11.622698"
+    },
+    {
+      "name": "Doki Doki Literature Club Plus!《心跳文學社Plus！》",
+      "current_price": "HKD 62",
+      "original_price": "HKD 89",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000043527",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/c/9/c9f19d077bc9bfb010ce6c729219e19f46f7768a0f7d886b0e684c74b68ff771_1785898871.jpg",
+      "page": 4,
+      "scraped_at": "2026-12-17T12:31:11.641144"
+    },
+    {
+      "name": "失落城堡",
+      "current_price": "HKD 19",
+      "original_price": "HKD 66",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000077864",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/7/9/79065bf4f9fab7ba6fc81e1cb4746f87ae45838ac22b216a6b205b390fb3af88_1786040622.jpg",
+      "page": 4,
+      "scraped_at": "2026-12-17T12:31:11.655837"
+    },
+    {
+      "name": "THE KING OF FIGHTERS XIII GLOBAL MATCH",
+      "current_price": "HKD 90",
+      "original_price": "HKD 180",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000062313",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/c/1c964bb8c8be8d0999cf6a490ae1d2d4149cc37e11f19a3cfc824c21a9e86d93_1785989485.jpg",
+      "page": 4,
+      "scraped_at": "2026-12-17T12:31:11.669567"
+    },
+    {
+      "name": "小小夢魘1+2",
+      "current_price": "HKD 83",
+      "original_price": "HKD 279",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000014047",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/b/bbd1bf7be1b6933b83e027931f85a5fbef414df057b99737c3f457119adc111d_1786338499.jpg",
+      "page": 5,
+      "scraped_at": "2026-12-17T12:31:17.658295"
     },
     {
       "name": "Resident Evil 0",
@@ -491,37 +501,7 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000012849",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/7/5/75eb0b31887bf0d66a40553f978172ba49c8d1404016d5054a27995b9f45bc55_1785762562.jpg",
       "page": 5,
-      "scraped_at": "2026-12-17T04:53:59.911538"
-    },
-    {
-      "name": "Hidden Legends 2",
-      "current_price": "HKD 10",
-      "original_price": "HKD 77",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000126196",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/6/863be30d1456af4121f88175184df35067c100abf1bbdfbd41605c266391828e_1786143797.jpg",
-      "page": 5,
-      "scraped_at": "2026-12-17T04:53:59.925628"
-    },
-    {
-      "name": "LEGO® Star Wars™: 天行者傳奇 (The Skywalker Saga)",
-      "current_price": "HKD 46",
-      "original_price": "HKD 468",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000049039",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/e/5/e52844f237f452c187db5daec14c3300f45d7be100c1dcff88c7188c8b9b48a9_1785924170.jpg",
-      "page": 5,
-      "scraped_at": "2026-12-17T04:53:59.939569"
-    },
-    {
-      "name": "Disco Elysium - The Final Cut",
-      "current_price": "HKD 99",
-      "original_price": "HKD 398",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000044920",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/d/f/df5237749af09dda942147e22f49a0118b98fa7b5081cf53b31e1bd6530e7a23_1785899779.jpg",
-      "page": 5,
-      "scraped_at": "2026-12-17T04:53:59.956001"
+      "scraped_at": "2026-12-17T12:31:17.672603"
     },
     {
       "name": "被囚禁的掌心 Deluxe Edition",
@@ -531,7 +511,47 @@
       "url": "https://ec.nintendo.com/HK/zh/bundles/70070000005864",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/1/91d6cf1c8b1e8f19c5d69ff00af68e22dc18178851ac88ba31a3311ee61a53ca_1786331226.jpg",
       "page": 5,
-      "scraped_at": "2026-12-17T04:53:59.970106"
+      "scraped_at": "2026-12-17T12:31:17.686892"
+    },
+    {
+      "name": "Moving Out 2 - Deluxe Edition",
+      "current_price": "HKD 51",
+      "original_price": "HKD 255",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000019467",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/d/c/dc5a6b1c57a73d4234d85810f6c04351bd8c2d418be05756253494011f146a92_1786353288.jpg",
+      "page": 5,
+      "scraped_at": "2026-12-17T12:31:17.702086"
+    },
+    {
+      "name": "三國志13 with 威力加強版",
+      "current_price": "HKD 171",
+      "original_price": "HKD 428",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000009301",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/d/3/d337ac6bd3f7ce299874cb9893583520a9081bee54d75e97d27a0588a04c80d5_1786331443.jpg",
+      "page": 5,
+      "scraped_at": "2026-12-17T12:31:17.715567"
+    },
+    {
+      "name": "LEGO® Star Wars™: 天行者傳奇 (The Skywalker Saga)",
+      "current_price": "HKD 46",
+      "original_price": "HKD 468",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000049039",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/e/5/e52844f237f452c187db5daec14c3300f45d7be100c1dcff88c7188c8b9b48a9_1785924170.jpg",
+      "page": 5,
+      "scraped_at": "2026-12-17T12:31:17.728697"
+    },
+    {
+      "name": "Disco Elysium - The Final Cut",
+      "current_price": "HKD 99",
+      "original_price": "HKD 398",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000044920",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/d/f/df5237749af09dda942147e22f49a0118b98fa7b5081cf53b31e1bd6530e7a23_1785899779.jpg",
+      "page": 5,
+      "scraped_at": "2026-12-17T12:31:17.742602"
     },
     {
       "name": "Townscaper",
@@ -541,17 +561,37 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000041421",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/6/5/65d077d4735c3bd4697682331503e9e9d2d035aee36963f73a6f79c6cd74dcec_1785881973.jpg",
       "page": 5,
-      "scraped_at": "2026-12-17T04:53:59.983562"
+      "scraped_at": "2026-12-17T12:31:17.757215"
     },
     {
-      "name": "Blasphemous 2",
-      "current_price": "HKD 50",
-      "original_price": "HKD 200",
+      "name": "被囚禁的掌心 Refrain Deluxe Edition",
+      "current_price": "HKD 184",
+      "original_price": "HKD 368",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000070350",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/a/4/a45e4ad81f8ffc845809126c7613fb002cee54717adbf2b00c84cdac949bacdf_1786022360.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000022240",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/3/c/3cfb347f8e259892f5a815cf989dd70ef51914a1e5db8c2e3d0c4e2c8d28c0bb_1786360670.jpg",
       "page": 5,
-      "scraped_at": "2026-12-17T04:53:59.997939"
+      "scraped_at": "2026-12-17T12:31:17.773138"
+    },
+    {
+      "name": "逆轉裁判123+456精選集",
+      "current_price": "HKD 229",
+      "original_price": "HKD 458",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000021720",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/3/f/3fbf55b3bfe15f319adf538bad87e1a878564d457870cbce0c5c6fa4d48baae1_1786360286.jpg",
+      "page": 5,
+      "scraped_at": "2026-12-17T12:31:17.786460"
+    },
+    {
+      "name": "Capcom Arcade Stadium Bundle",
+      "current_price": "HKD 78",
+      "original_price": "HKD 312",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000011575",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/2/020b39c909b15547d08f08511e3034f03c32c7fea8758c0a32f1c43bc087b5fc_1786334726.jpg",
+      "page": 5,
+      "scraped_at": "2026-12-17T12:31:17.802265"
     },
     {
       "name": "創意咖啡店物語(Cafe Master Story)",
@@ -561,37 +601,7 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000067960",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/c/8/c8e527515cdbde3321778f0395100fcac520debb4c6a5dc0078d321c112668b3_1786014577.jpg",
       "page": 5,
-      "scraped_at": "2026-12-17T04:54:00.012679"
-    },
-    {
-      "name": "我的超級現充生活 for Nintendo Switch",
-      "current_price": "HKD 61",
-      "original_price": "HKD 68",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000077561",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/8/1873e3a7899a93e879d8446ff077f3dc8ae0762e6946e46baed8ee84d99a38ce_1786040388.jpg",
-      "page": 5,
-      "scraped_at": "2026-12-17T04:54:00.027562"
-    },
-    {
-      "name": "Famous Duo合輯包",
-      "current_price": "HKD 50",
-      "original_price": "HKD 635",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000018005",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/6/b6a6d871c4bd3be870dbaa10b60eaf46c3cb87f98d89a3f1774356f4d21877e6_1786346079.jpg",
-      "page": 5,
-      "scraped_at": "2026-12-17T04:54:00.043920"
-    },
-    {
-      "name": "The Knight Witch",
-      "current_price": "HKD 13",
-      "original_price": "HKD 130",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000052926",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/b/9b998a1205382d46f7965a30c82dc79f520bb8a336f09028db2c211ad14745ba_1785942351.jpg",
-      "page": 5,
-      "scraped_at": "2026-12-17T04:54:00.061222"
+      "scraped_at": "2026-12-17T12:31:17.816002"
     },
     {
       "name": "LEGO® 超人特攻隊",
@@ -600,8 +610,28 @@
       "discount": "",
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000010701",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/5/2/527fda2c549f1b5912b581860a6cb7fbb170cff9c480935e45df67f1251adc3b_1793243486.jpg",
-      "page": 5,
-      "scraped_at": "2026-12-17T04:54:00.076712"
+      "page": 6,
+      "scraped_at": "2026-12-17T12:31:26.527231"
+    },
+    {
+      "name": "Blasphemous 2",
+      "current_price": "HKD 50",
+      "original_price": "HKD 200",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000070350",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/a/4/a45e4ad81f8ffc845809126c7613fb002cee54717adbf2b00c84cdac949bacdf_1786022360.jpg",
+      "page": 6,
+      "scraped_at": "2026-12-17T12:31:26.541152"
+    },
+    {
+      "name": "Hidden Legends 2",
+      "current_price": "HKD 10",
+      "original_price": "HKD 77",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000126196",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/6/863be30d1456af4121f88175184df35067c100abf1bbdfbd41605c266391828e_1786143797.jpg",
+      "page": 6,
+      "scraped_at": "2026-12-17T12:31:26.554988"
     },
     {
       "name": "失落城堡豪華版",
@@ -611,17 +641,17 @@
       "url": "https://ec.nintendo.com/HK/zh/bundles/70070000021663",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/e/d/ed6445ff77813478b307c9a6300e0f85a4e8b2dfe1f58ba0b1237211f8d794c8_1786360133.jpg",
       "page": 6,
-      "scraped_at": "2026-12-17T04:54:07.241411"
+      "scraped_at": "2026-12-17T12:31:26.568642"
     },
     {
-      "name": "被囚禁的掌心 Refrain Deluxe Edition",
-      "current_price": "HKD 184",
-      "original_price": "HKD 368",
+      "name": "Crypt of the NecroDancer: Nintendo Switch Edition",
+      "current_price": "HKD 10",
+      "original_price": "HKD 95",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000022240",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/3/c/3cfb347f8e259892f5a815cf989dd70ef51914a1e5db8c2e3d0c4e2c8d28c0bb_1786360670.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000042072",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/a/d/ad8d2d84003c50275284c7ed79e2aadd3cd879a121c9c62c4ca2c9fa595e5ef4_1785888362.jpg",
       "page": 6,
-      "scraped_at": "2026-12-17T04:54:07.255587"
+      "scraped_at": "2026-12-17T12:31:26.582017"
     },
     {
       "name": "逆轉裁判456　王泥喜精選集",
@@ -631,17 +661,17 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000067775",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/5/9/591033aefa4c48cdda2ff6d7498566df397f90fee311d8189769f9989d776186_1786014435.jpg",
       "page": 6,
-      "scraped_at": "2026-12-17T04:54:07.269027"
+      "scraped_at": "2026-12-17T12:31:26.595429"
     },
     {
-      "name": "小小夢魘1+2",
-      "current_price": "HKD 83",
-      "original_price": "HKD 279",
+      "name": "Famous Duo合輯包",
+      "current_price": "HKD 50",
+      "original_price": "HKD 635",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000014047",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/b/bbd1bf7be1b6933b83e027931f85a5fbef414df057b99737c3f457119adc111d_1786338499.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000018005",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/6/b6a6d871c4bd3be870dbaa10b60eaf46c3cb87f98d89a3f1774356f4d21877e6_1786346079.jpg",
       "page": 6,
-      "scraped_at": "2026-12-17T04:54:07.282994"
+      "scraped_at": "2026-12-17T12:31:26.609334"
     },
     {
       "name": "《EA SPORTS FC™ 27》終極版",
@@ -651,17 +681,17 @@
       "url": "https://ec.nintendo.com/HK/zh/bundles/70070000036472",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/5/c/5ca70a5faf834247f3e4813da0c1331fc68eed4a4aea32b9ba55e0003daacab2_1790265789.jpg",
       "page": 6,
-      "scraped_at": "2026-12-17T04:54:07.296458"
+      "scraped_at": "2026-12-17T12:31:26.623282"
     },
     {
-      "name": "Sky Games 天空遊戲 Gold Edition",
-      "current_price": "HKD 10",
-      "original_price": "HKD 299",
+      "name": "The Knight Witch",
+      "current_price": "HKD 13",
+      "original_price": "HKD 130",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000030612",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/4/24521ecfa9794839318f73790e7037189b3f6858e52a701d65b17984d242ca80_1786388591.JPG",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000052926",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/b/9b998a1205382d46f7965a30c82dc79f520bb8a336f09028db2c211ad14745ba_1785942351.jpg",
       "page": 6,
-      "scraped_at": "2026-12-17T04:54:07.309889"
+      "scraped_at": "2026-12-17T12:31:26.636494"
     },
     {
       "name": "《Sherlock Holmes: Crimes and Punishments》 + 《Sherlock Holmes: The Devil's Daughter》捆綁包",
@@ -671,7 +701,7 @@
       "url": "https://ec.nintendo.com/HK/zh/bundles/70070000014171",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/7/e/7e7b80f72a5bb30d7d177002ac39f1800d851eafdbb87b23a52dc40bc29b00b8_1786338554.jpg",
       "page": 6,
-      "scraped_at": "2026-12-17T04:54:07.324041"
+      "scraped_at": "2026-12-17T12:31:26.650235"
     },
     {
       "name": "Yuppie Psycho: Executive Edition",
@@ -681,7 +711,7 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000030173",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/6/16877b471ef81178a5be8059e1b4c1357a4ac51599e8f7630c3f2946053442fd_1785819696.jpg",
       "page": 6,
-      "scraped_at": "2026-12-17T04:54:07.338099"
+      "scraped_at": "2026-12-17T12:31:26.666525"
     },
     {
       "name": "數碼寶貝物語 時空異客",
@@ -691,7 +721,7 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000084203",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/e/0ed3896b5c1c04aaffd29697c2511cccf459096af96752b0c5ecde6f722a535f_1786054593.jpg",
       "page": 6,
-      "scraped_at": "2026-12-17T04:54:07.351382"
+      "scraped_at": "2026-12-17T12:31:26.682702"
     },
     {
       "name": "Just Pool",
@@ -700,28 +730,18 @@
       "discount": "",
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000142903",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/d/fddf4556c2556911303386104edd743d98ac5bfb2509b976fa74e7282d3ca5ee_1796227808.jpg",
-      "page": 6,
-      "scraped_at": "2026-12-17T04:54:07.364702"
+      "page": 7,
+      "scraped_at": "2026-12-17T12:31:35.362321"
     },
     {
-      "name": "The Survivalists",
-      "current_price": "HKD 19",
-      "original_price": "HKD 196",
+      "name": "Sky Games 天空遊戲 Gold Edition",
+      "current_price": "HKD 10",
+      "original_price": "HKD 299",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000032628",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/9/097d1d615a254c7ccc51b9652b2f833a04d7d609ec36ff72bd103280e33438df_1785821191.jpg",
-      "page": 6,
-      "scraped_at": "2026-12-17T04:54:07.380949"
-    },
-    {
-      "name": "LEGO® DC 超級反派",
-      "current_price": "HKD 38",
-      "original_price": "HKD 429",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000013222",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/5/85e5262d17f3da11883c8ff510cc168b84b75fdca2cb2a7c3ee6b32c18590af2_1785762913.jpg",
-      "page": 6,
-      "scraped_at": "2026-12-17T04:54:07.395831"
+      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000030612",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/4/24521ecfa9794839318f73790e7037189b3f6858e52a701d65b17984d242ca80_1786388591.JPG",
+      "page": 7,
+      "scraped_at": "2026-12-17T12:31:35.376559"
     },
     {
       "name": "JOJO的奇妙冒險 群星之戰 重製版",
@@ -731,7 +751,7 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000054239",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/a/c/acef9c92a3cb45893e48ab29bde9285ce7ea77fd8cc38d0e955c7d37962abaed_1785943329.jpg",
       "page": 7,
-      "scraped_at": "2026-12-17T04:54:13.602898"
+      "scraped_at": "2026-12-17T12:31:35.390108"
     },
     {
       "name": "空之軌跡 the 1st 數位豪華版",
@@ -741,7 +761,7 @@
       "url": "https://ec.nintendo.com/HK/zh/bundles/70070000029749",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/a/2a07e6faf8d73609677d1d3ba89dbbe929e45d8224f705095c7ca4a986266d6d_1786385276.jpg",
       "page": 7,
-      "scraped_at": "2026-12-17T04:54:13.616946"
+      "scraped_at": "2026-12-17T12:31:35.404029"
     },
     {
       "name": "紀念碑谷：典藏集",
@@ -751,37 +771,7 @@
       "url": "https://ec.nintendo.com/HK/zh/bundles/70070000027485",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/3/13b8365db2142a7c3238260fb3bf9a2b426ab57b69fb67a46b7411619cc77d80_1786378480.jpg",
       "page": 7,
-      "scraped_at": "2026-12-17T04:54:13.630298"
-    },
-    {
-      "name": "哆啦A夢的銅鑼燒店物語 (Doraemon Dorayaki Shop Story)",
-      "current_price": "HKD 114",
-      "original_price": "HKD 150",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000078679",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/4/c/4cd93c1e604a39651a86d022a7b599745b4980a0f8c9dda449d84b8562e1d7f0_1788488179.jpg",
-      "page": 7,
-      "scraped_at": "2026-12-17T04:54:13.644770"
-    },
-    {
-      "name": "《忍者龜：史林特的命運》- 白金版",
-      "current_price": "HKD 110",
-      "original_price": "HKD 369",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000039294",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/4/2/428761b81638c18163819277ce048797618fec38e426d6f11832e73207763ca8_1790296037.jpg",
-      "page": 7,
-      "scraped_at": "2026-12-17T04:54:13.658457"
-    },
-    {
-      "name": "Guidus Zero",
-      "current_price": "HKD 48",
-      "original_price": "HKD 61",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000135639",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/d/c/dcd6cb58772746351e10707bdd61560d16cb65214eee5daa256ad2efbecd82f6_1796223858.jpeg",
-      "page": 7,
-      "scraped_at": "2026-12-17T04:54:13.671654"
+      "scraped_at": "2026-12-17T12:31:35.417432"
     },
     {
       "name": "七龍珠Z 卡卡洛特 + 新覺醒篇 MASTER EDITION",
@@ -791,7 +781,47 @@
       "url": "https://ec.nintendo.com/HK/zh/bundles/70070000029238",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/c/4/c4daf912c3c90e1faac9b8ad2361d1dbb32beea9366eaf63d86b29b9e6a5c35d_1786384897.jpg",
       "page": 7,
-      "scraped_at": "2026-12-17T04:54:13.685405"
+      "scraped_at": "2026-12-17T12:31:35.430536"
+    },
+    {
+      "name": "LEGO® DC 超級反派",
+      "current_price": "HKD 38",
+      "original_price": "HKD 429",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000013222",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/5/85e5262d17f3da11883c8ff510cc168b84b75fdca2cb2a7c3ee6b32c18590af2_1785762913.jpg",
+      "page": 7,
+      "scraped_at": "2026-12-17T12:31:35.444116"
+    },
+    {
+      "name": "山河旅探",
+      "current_price": "HKD 71",
+      "original_price": "HKD 89",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000117445",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/0/00a17a73a965d7bae5fa05388567813591b3a85c408ede16ab0c84407bbd757a_1787761892.jpg",
+      "page": 7,
+      "scraped_at": "2026-12-17T12:31:35.458701"
+    },
+    {
+      "name": "The Survivalists",
+      "current_price": "HKD 19",
+      "original_price": "HKD 196",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000032628",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/9/097d1d615a254c7ccc51b9652b2f833a04d7d609ec36ff72bd103280e33438df_1785821191.jpg",
+      "page": 7,
+      "scraped_at": "2026-12-17T12:31:35.473568"
+    },
+    {
+      "name": "Guidus Zero",
+      "current_price": "HKD 48",
+      "original_price": "HKD 61",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000135639",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/d/c/dcd6cb58772746351e10707bdd61560d16cb65214eee5daa256ad2efbecd82f6_1796223858.jpeg",
+      "page": 7,
+      "scraped_at": "2026-12-17T12:31:35.486868"
     },
     {
       "name": "XCOM 2 典藏合輯",
@@ -801,67 +831,17 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000025495",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/a/c/ac2caa9aeafa916dde4c0acbdc8023375ebd03fc1bab46817032721143fb7885_1785801856.jpg",
       "page": 7,
-      "scraped_at": "2026-12-17T04:54:13.699242"
+      "scraped_at": "2026-12-17T12:31:35.503178"
     },
     {
-      "name": "Cat Quest III",
-      "current_price": "HKD 56",
-      "original_price": "HKD 141",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000067863",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/6/a/6abf945dc3a7ecd14edd872a1a61d4dec5c7ef2c82f04b056b0d2c441c498bcc_1786014585.jpg",
-      "page": 7,
-      "scraped_at": "2026-12-17T04:54:13.714063"
-    },
-    {
-      "name": "IGS Classic Arcade Collection",
-      "current_price": "HKD 136",
-      "original_price": "HKD 228",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000053164",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/c/f/cf3295b4d56d68c8e366d558564fc007ff2af5d58e9464f747ab601acbf2f7d3_1785942589.jpg",
-      "page": 7,
-      "scraped_at": "2026-12-17T04:54:13.727360"
-    },
-    {
-      "name": "Figment",
-      "current_price": "HKD 10",
+      "name": "七龍珠Z 卡卡洛特 + 新覺醒篇",
+      "current_price": "HKD 74",
       "original_price": "HKD 149",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000039725",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/4/f4559b3956615e14e17e8fad94a14daf9815fc6c1fa1ccc6f0a319e9127316a7_1785874996.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000035340",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/3/4/34edc8602f06b469113b3a01f9d4e75880be2037889b5ca7083acfd21c364f17_1785859992.jpg",
       "page": 7,
-      "scraped_at": "2026-12-17T04:54:13.743101"
-    },
-    {
-      "name": "Monster Hunter Stories 2: 破滅之翼",
-      "current_price": "HKD 74",
-      "original_price": "HKD 298",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000016891",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/b/2bea0d09a1ae29841101070292dfa1ec9945ecc2336fc2cbad955fdaf9143665_1785780075.jpg",
-      "page": 7,
-      "scraped_at": "2026-12-17T04:54:13.757328"
-    },
-    {
-      "name": "The Great Ace Attorney Chronicles",
-      "current_price": "HKD 124",
-      "original_price": "HKD 312",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000024291",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/5/6/56eeb1c13ac89988a1c9e8bda24c2deaa9cf33da0705b1de95b843ebe9b70f3a_1785795858.jpg",
-      "page": 8,
-      "scraped_at": "2026-12-17T04:54:21.578721"
-    },
-    {
-      "name": "Trombone Champ",
-      "current_price": "HKD 26",
-      "original_price": "HKD 76",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000065992",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/f/9f86ca2e88e1daf4c4c0b54b03c3306d2fc47f0162c3f4ccd7f03975264a4bf8_1786007360.jpg",
-      "page": 8,
-      "scraped_at": "2026-12-17T04:54:21.592567"
+      "scraped_at": "2026-12-17T12:31:35.517122"
     },
     {
       "name": "Insurmountable",
@@ -871,17 +851,57 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000065068",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/3/7/3715d32f4c08ba9233affd6eaead63a0ae9fb294b2451f29700190bba5f0277c_1785997188.jpg",
       "page": 8,
-      "scraped_at": "2026-12-17T04:54:21.605545"
+      "scraped_at": "2026-12-17T12:31:39.431295"
     },
     {
-      "name": "黑相集：稀望鎮 (The Dark Pictures Anthology: Little Hope)",
-      "current_price": "HKD 37",
-      "original_price": "HKD 149",
+      "name": "Cat Quest III",
+      "current_price": "HKD 56",
+      "original_price": "HKD 141",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000051068",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/d/7/d7a0ba3d17b920da7d922164c22f7465a15623aca3d4979b0b82d7f695268902_1785931489.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000067863",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/6/a/6abf945dc3a7ecd14edd872a1a61d4dec5c7ef2c82f04b056b0d2c441c498bcc_1786014585.jpg",
       "page": 8,
-      "scraped_at": "2026-12-17T04:54:21.619054"
+      "scraped_at": "2026-12-17T12:31:39.445153"
+    },
+    {
+      "name": "《忍者龜：史林特的命運》- 白金版",
+      "current_price": "HKD 110",
+      "original_price": "HKD 369",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000039294",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/4/2/428761b81638c18163819277ce048797618fec38e426d6f11832e73207763ca8_1790296037.jpg",
+      "page": 8,
+      "scraped_at": "2026-12-17T12:31:39.458878"
+    },
+    {
+      "name": "Monster Hunter Stories 2: 破滅之翼",
+      "current_price": "HKD 74",
+      "original_price": "HKD 298",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000016891",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/b/2bea0d09a1ae29841101070292dfa1ec9945ecc2336fc2cbad955fdaf9143665_1785780075.jpg",
+      "page": 8,
+      "scraped_at": "2026-12-17T12:31:39.472702"
+    },
+    {
+      "name": "哆啦A夢的銅鑼燒店物語 (Doraemon Dorayaki Shop Story)",
+      "current_price": "HKD 114",
+      "original_price": "HKD 150",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000078679",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/4/c/4cd93c1e604a39651a86d022a7b599745b4980a0f8c9dda449d84b8562e1d7f0_1788488179.jpg",
+      "page": 8,
+      "scraped_at": "2026-12-17T12:31:39.486750"
+    },
+    {
+      "name": "IGS Classic Arcade Collection",
+      "current_price": "HKD 136",
+      "original_price": "HKD 228",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000053164",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/c/f/cf3295b4d56d68c8e366d558564fc007ff2af5d58e9464f747ab601acbf2f7d3_1785942589.jpg",
+      "page": 8,
+      "scraped_at": "2026-12-17T12:31:39.499855"
     },
     {
       "name": "真人快打™1：終極版 Mortal Kombat™ 1: Definitive Edition",
@@ -891,67 +911,27 @@
       "url": "https://ec.nintendo.com/HK/zh/bundles/70070000027807",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/d/9d48f00a92e93559dbb760d5dced8ec0f06fe5a1930850850233ab44622d7983_1786378714.jpg",
       "page": 8,
-      "scraped_at": "2026-12-17T04:54:21.633001"
+      "scraped_at": "2026-12-17T12:31:39.513123"
     },
     {
-      "name": "山河旅探",
-      "current_price": "HKD 71",
-      "original_price": "HKD 89",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000117445",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/0/00a17a73a965d7bae5fa05388567813591b3a85c408ede16ab0c84407bbd757a_1787761892.jpg",
-      "page": 8,
-      "scraped_at": "2026-12-17T04:54:21.645944"
-    },
-    {
-      "name": "七龍珠Z 卡卡洛特 + 新覺醒篇",
-      "current_price": "HKD 74",
+      "name": "黑相集：稀望鎮 (The Dark Pictures Anthology: Little Hope)",
+      "current_price": "HKD 37",
       "original_price": "HKD 149",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000035340",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/3/4/34edc8602f06b469113b3a01f9d4e75880be2037889b5ca7083acfd21c364f17_1785859992.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000051068",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/d/7/d7a0ba3d17b920da7d922164c22f7465a15623aca3d4979b0b82d7f695268902_1785931489.jpg",
       "page": 8,
-      "scraped_at": "2026-12-17T04:54:21.660698"
+      "scraped_at": "2026-12-17T12:31:39.526725"
     },
     {
-      "name": "A Little to the Left",
-      "current_price": "HKD 48",
-      "original_price": "HKD 120",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000058834",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/5/256bd3ebd32d472158a53f95206f55f566f1253dc472f3dc3967be31214816d8_1785964248.jpg",
-      "page": 8,
-      "scraped_at": "2026-12-17T04:54:21.674054"
-    },
-    {
-      "name": "SONIC MANIA",
-      "current_price": "HKD 44",
-      "original_price": "HKD 148",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000012912",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/3/83b19ef59f183d67a653340b7078923731c72db10daa196245e9134704018ddb_1785762678.jpg",
-      "page": 8,
-      "scraped_at": "2026-12-17T04:54:21.688757"
-    },
-    {
-      "name": "神器行者",
+      "name": "Figment",
       "current_price": "HKD 10",
-      "original_price": "HKD 48",
+      "original_price": "HKD 149",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000084296",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/5/05d34d787e23df87c28e27b37ae302f9ffa75182c619e5402e170028f114e0d9_1786054626.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000039725",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/4/f4559b3956615e14e17e8fad94a14daf9815fc6c1fa1ccc6f0a319e9127316a7_1785874996.jpg",
       "page": 8,
-      "scraped_at": "2026-12-17T04:54:21.701677"
-    },
-    {
-      "name": "Capcom Arcade 2nd Stadium Bundle",
-      "current_price": "HKD 77",
-      "original_price": "HKD 308",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000013761",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/2/b24fb5d2867d2fc9921899b18b228f572c90cce65db9598d205a48222b441aba_1786338324.jpg",
-      "page": 8,
-      "scraped_at": "2026-12-17T04:54:21.717398"
+      "scraped_at": "2026-12-17T12:31:39.541521"
     },
     {
       "name": "Silver Pines",
@@ -961,27 +941,47 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000130806",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/4/84fd3cf7b74aad7b3d806477a05d7325629cc152777264882840c9996af1488a_1791389441.jpg",
       "page": 8,
-      "scraped_at": "2026-12-17T04:54:21.735224"
+      "scraped_at": "2026-12-17T12:31:39.555643"
     },
     {
-      "name": "Achilles Bundle: Legends Untold & Survivor",
-      "current_price": "HKD 43",
-      "original_price": "HKD 219",
+      "name": "隊長小翼 新秀崛起 數位豪華版",
+      "current_price": "HKD 55",
+      "original_price": "HKD 479",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000033082",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/1/112e53c1422aae08a4e10a92046deb6effcd4156feb9abb9b0c7290ca634473c_1789228944.jpg",
-      "page": 9,
-      "scraped_at": "2026-12-17T04:54:30.863969"
+      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000010942",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/4/8/48487572a43dba06b1b404fa669700ca023f671e1bcf74bd4b62b1ad4a2700ff_1786331694.jpg",
+      "page": 8,
+      "scraped_at": "2026-12-17T12:31:39.573728"
     },
     {
-      "name": "The Men of Yoshiwara: Ohgiya",
-      "current_price": "HKD 46",
-      "original_price": "HKD 117",
+      "name": "無休仙途（豪華版）",
+      "current_price": "HKD 136",
+      "original_price": "HKD 171",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000029789",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/8/9875af2076ae25261c72d8fc6ed984252f0a509c0ddfd9a737c928ad9bc5c61d_1785813993.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000038342",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/e/4/e4e974cc763a03a668765b9e4794ca86e68293346d026ec771d07578d8323c73_1786407125.jpg",
+      "page": 8,
+      "scraped_at": "2026-12-17T12:31:39.594884"
+    },
+    {
+      "name": "SONIC MANIA",
+      "current_price": "HKD 44",
+      "original_price": "HKD 148",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000012912",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/3/83b19ef59f183d67a653340b7078923731c72db10daa196245e9134704018ddb_1785762678.jpg",
       "page": 9,
-      "scraped_at": "2026-12-17T04:54:30.877616"
+      "scraped_at": "2026-12-17T12:31:46.367170"
+    },
+    {
+      "name": "Boomerang Fu",
+      "current_price": "HKD 73",
+      "original_price": "HKD 105",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000043302",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/5/b/5b04f7692d8e0590ad1e1c5868df5fe76004bb5587e090e0e42d1631673acfa4_1785889205.jpg",
+      "page": 9,
+      "scraped_at": "2026-12-17T12:31:46.380964"
     },
     {
       "name": "Japanese Rural Life Adventure",
@@ -991,87 +991,57 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000118608",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/4/0486f254f5ccdbb91999ab566731da9f2681dfd734c4625153f2c986c18feb77_1786130450.jpg",
       "page": 9,
-      "scraped_at": "2026-12-17T04:54:30.891017"
+      "scraped_at": "2026-12-17T12:31:46.393890"
     },
     {
-      "name": "無休仙途（豪華版）",
-      "current_price": "HKD 136",
-      "original_price": "HKD 171",
+      "name": "Capcom Arcade 2nd Stadium Bundle",
+      "current_price": "HKD 77",
+      "original_price": "HKD 308",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000038342",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/e/4/e4e974cc763a03a668765b9e4794ca86e68293346d026ec771d07578d8323c73_1786407125.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000013761",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/2/b24fb5d2867d2fc9921899b18b228f572c90cce65db9598d205a48222b441aba_1786338324.jpg",
       "page": 9,
-      "scraped_at": "2026-12-17T04:54:30.904669"
+      "scraped_at": "2026-12-17T12:31:46.407471"
     },
     {
-      "name": "Winter Burrow",
-      "current_price": "HKD 68",
-      "original_price": "HKD 125",
+      "name": "A Little to the Left",
+      "current_price": "HKD 48",
+      "original_price": "HKD 120",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000098411",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/1/9168fb8e4f32b40d957cc3d97ef4c16395c8014d5bfa49f48bf4b1a08a27851a_1786093348.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000058834",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/5/256bd3ebd32d472158a53f95206f55f566f1253dc472f3dc3967be31214816d8_1785964248.jpg",
       "page": 9,
-      "scraped_at": "2026-12-17T04:54:30.918512"
+      "scraped_at": "2026-12-17T12:31:46.420857"
     },
     {
-      "name": "《席德·梅爾的文明帝國VI 典藏版》",
-      "current_price": "HKD 219",
-      "original_price": "HKD 548",
+      "name": "東方夜雀食堂",
+      "current_price": "HKD 134",
+      "original_price": "HKD 192",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000012601",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/f/ffef4e7e71aa2d665ab2f215afb246bfdb07a30d54a4a81ad8bf0b59af2c25e6_1786335055.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000073909",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/4/a/4a76f9fdef1737907e455d7aaf8a77025f6bc194ef73f1cb6b8107d0e97a9a1d_1786033243.jpg",
       "page": 9,
-      "scraped_at": "2026-12-17T04:54:30.931925"
+      "scraped_at": "2026-12-17T12:31:46.434619"
     },
     {
-      "name": "隊長小翼 新秀崛起 數位豪華版",
-      "current_price": "HKD 55",
-      "original_price": "HKD 479",
+      "name": "深淵絕賭：千王處刑 - Digital Deluxe Edition",
+      "current_price": "HKD 30",
+      "original_price": "HKD 153",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000010942",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/4/8/48487572a43dba06b1b404fa669700ca023f671e1bcf74bd4b62b1ad4a2700ff_1786331694.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000095933",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/3/a/3a5bc2dbdf31a334cdad0fa43595afc8898abadef284e0ed14e5252cc8bd5171_1786083264.jpg",
       "page": 9,
-      "scraped_at": "2026-12-17T04:54:30.945425"
+      "scraped_at": "2026-12-17T12:31:46.449701"
     },
     {
-      "name": "超級機器人大戰Ｔ",
-      "current_price": "HKD 98",
-      "original_price": "HKD 559",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000015667",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/4/e/4e20966c61e9df3177067ceca996fba60878bf392a9eb76425b6222bff32b23c_1785773931.jpg",
-      "page": 9,
-      "scraped_at": "2026-12-17T04:54:30.959032"
-    },
-    {
-      "name": "Unrailed!",
-      "current_price": "HKD 22",
-      "original_price": "HKD 149",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000034670",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/7/97ebba944960b2d50921b89f288ed033b8382553647fcfc43f67cd6d9766fd1c_1785859393.jpg",
-      "page": 9,
-      "scraped_at": "2026-12-17T04:54:30.972356"
-    },
-    {
-      "name": "神來之筆：心之奇旅 (THE PERFECT PENCIL)",
-      "current_price": "HKD 10",
-      "original_price": "HKD 150",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000098095",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/5/053b22226ece0ab4c88010a05d24f233281c2b1006bb632467a978fb306f18c1_1786087138.jpg",
-      "page": 9,
-      "scraped_at": "2026-12-17T04:54:30.986160"
-    },
-    {
-      "name": "夢見雪花～Dream of Tiny Snow～",
-      "current_price": "HKD 35",
+      "name": "情感反詐模擬器",
+      "current_price": "HKD 41",
       "original_price": "HKD 59",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000063224",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/a/9aed00e62c423f6c7e490587c409629c7da4c7edcfe30bf096a063f09bdb745e_1785990027.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000104229",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/8/f82ad3d886eda45f51ca06fd507a2484a3760cf1139edd93b0dd5f4932add97f_1786104150.jpg",
       "page": 9,
-      "scraped_at": "2026-12-17T04:54:31.002410"
+      "scraped_at": "2026-12-17T12:31:46.464231"
     },
     {
       "name": "Mega Mall Story",
@@ -1081,37 +1051,67 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000031859",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/7/0/705b4454dc09089cfc549231a9941b0e3377dc6fc25b31b283fe7de4c7043afe_1785820629.jpg",
       "page": 9,
-      "scraped_at": "2026-12-17T04:54:31.016532"
+      "scraped_at": "2026-12-17T12:31:46.477583"
     },
     {
-      "name": "SPY×FAMILY 間諜家家酒 日記大作戰",
+      "name": "超級機器人大戰Ｔ",
       "current_price": "HKD 98",
-      "original_price": "HKD 399",
+      "original_price": "HKD 559",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000064543",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/e/f/ef0a529f7144b964fc358952e215c58d49ad2f4a0622e904f25ecf6ee037419b_1788484694.jpg",
-      "page": 10,
-      "scraped_at": "2026-12-17T04:54:37.531931"
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000015667",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/4/e/4e20966c61e9df3177067ceca996fba60878bf392a9eb76425b6222bff32b23c_1785773931.jpg",
+      "page": 9,
+      "scraped_at": "2026-12-17T12:31:46.490829"
     },
     {
-      "name": "深淵絕賭：千王處刑 - Digital Deluxe Edition",
-      "current_price": "HKD 30",
-      "original_price": "HKD 153",
+      "name": "The Great Ace Attorney Chronicles",
+      "current_price": "HKD 124",
+      "original_price": "HKD 312",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000095933",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/3/a/3a5bc2dbdf31a334cdad0fa43595afc8898abadef284e0ed14e5252cc8bd5171_1786083264.jpg",
-      "page": 10,
-      "scraped_at": "2026-12-17T04:54:37.545272"
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000024291",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/5/6/56eeb1c13ac89988a1c9e8bda24c2deaa9cf33da0705b1de95b843ebe9b70f3a_1785795858.jpg",
+      "page": 9,
+      "scraped_at": "2026-12-17T12:31:46.506444"
     },
     {
-      "name": "情感反詐模擬器",
-      "current_price": "HKD 41",
+      "name": "明治東京戀語 Full Moon",
+      "current_price": "HKD 170",
+      "original_price": "HKD 340",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000079188",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/f/9f2f4e378e63fbf203f6592e0aaf36613136443ec9dba7f65e6f0b5b0a5390ae_1786043945.jpg",
+      "page": 9,
+      "scraped_at": "2026-12-17T12:31:46.520220"
+    },
+    {
+      "name": "Winter Burrow",
+      "current_price": "HKD 68",
+      "original_price": "HKD 125",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000098411",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/1/9168fb8e4f32b40d957cc3d97ef4c16395c8014d5bfa49f48bf4b1a08a27851a_1786093348.jpg",
+      "page": 10,
+      "scraped_at": "2026-12-17T12:31:53.586996"
+    },
+    {
+      "name": "Achilles Bundle: Legends Untold & Survivor",
+      "current_price": "HKD 43",
+      "original_price": "HKD 219",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000033082",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/1/112e53c1422aae08a4e10a92046deb6effcd4156feb9abb9b0c7290ca634473c_1789228944.jpg",
+      "page": 10,
+      "scraped_at": "2026-12-17T12:31:53.600934"
+    },
+    {
+      "name": "夢見雪花～Dream of Tiny Snow～",
+      "current_price": "HKD 35",
       "original_price": "HKD 59",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000104229",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/8/f82ad3d886eda45f51ca06fd507a2484a3760cf1139edd93b0dd5f4932add97f_1786104150.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000063224",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/a/9aed00e62c423f6c7e490587c409629c7da4c7edcfe30bf096a063f09bdb745e_1785990027.jpg",
       "page": 10,
-      "scraped_at": "2026-12-17T04:54:37.558458"
+      "scraped_at": "2026-12-17T12:31:53.614564"
     },
     {
       "name": "Ship of Fools - Completely Foolish Edition",
@@ -1121,67 +1121,57 @@
       "url": "https://ec.nintendo.com/HK/zh/bundles/70070000035731",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/4/24dc74366aaa1ac91f609c1dcf7fb947e84b8e1fb446bc55d524e88bcd3e59ee_1786400036.jpg",
       "page": 10,
-      "scraped_at": "2026-12-17T04:54:37.572237"
+      "scraped_at": "2026-12-17T12:31:53.630786"
     },
     {
-      "name": "Crypt of the NecroDancer: Nintendo Switch Edition",
+      "name": "The Men of Yoshiwara: Ohgiya",
+      "current_price": "HKD 46",
+      "original_price": "HKD 117",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000029789",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/8/9875af2076ae25261c72d8fc6ed984252f0a509c0ddfd9a737c928ad9bc5c61d_1785813993.jpg",
+      "page": 10,
+      "scraped_at": "2026-12-17T12:31:53.644018"
+    },
+    {
+      "name": "《席德·梅爾的文明帝國VI 典藏版》",
+      "current_price": "HKD 219",
+      "original_price": "HKD 548",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000012601",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/f/ffef4e7e71aa2d665ab2f215afb246bfdb07a30d54a4a81ad8bf0b59af2c25e6_1786335055.jpg",
+      "page": 10,
+      "scraped_at": "2026-12-17T12:31:53.657048"
+    },
+    {
+      "name": "神器行者",
       "current_price": "HKD 10",
-      "original_price": "HKD 95",
+      "original_price": "HKD 48",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000042072",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/a/d/ad8d2d84003c50275284c7ed79e2aadd3cd879a121c9c62c4ca2c9fa595e5ef4_1785888362.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000084296",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/5/05d34d787e23df87c28e27b37ae302f9ffa75182c619e5402e170028f114e0d9_1786054626.jpg",
       "page": 10,
-      "scraped_at": "2026-12-17T04:54:37.585005"
+      "scraped_at": "2026-12-17T12:31:53.670116"
     },
     {
-      "name": "Mega Man X Legacy Collection",
-      "current_price": "HKD 55",
-      "original_price": "HKD 138",
+      "name": "Maestro 大師指揮",
+      "current_price": "HKD 166",
+      "original_price": "HKD 238",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000010481",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/d/c/dcc48ff2b6570053bea32702a3f8abcd8be547e8185c33e2abe867cd668b8bcd_1785755828.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000110145",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/3/a/3aad5c9bf2d876977dee4c1ca9b467213daa6bfb9bfd24513b386f5231b182e8_1797403513.jpg",
       "page": 10,
-      "scraped_at": "2026-12-17T04:54:37.597689"
+      "scraped_at": "2026-12-17T12:31:53.683779"
     },
     {
-      "name": "Mega Man X Legacy Collection 2",
-      "current_price": "HKD 55",
-      "original_price": "HKD 138",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000010482",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/7/972ad89183b4415304d8717410c6d294195e5851702bcb27f6ecf09d94e37cd8_1785755838.jpg",
-      "page": 10,
-      "scraped_at": "2026-12-17T04:54:37.610798"
-    },
-    {
-      "name": "Pocket Academy",
-      "current_price": "HKD 29",
-      "original_price": "HKD 90",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000032452",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/e/fe58e488935839d13210062746323f6221d670d40cf8956407645d4891491f1a_1792119014.jpg",
-      "page": 10,
-      "scraped_at": "2026-12-17T04:54:37.624014"
-    },
-    {
-      "name": "三國志8 REMAKE with 威力加強版",
-      "current_price": "HKD 316",
-      "original_price": "HKD 528",
-      "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/bundles/70070000031883",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/b/0bfd35b786f6cd85e77ed76f565a9615b500c6ac13c6076f730586b41ca8b58c_1786392265.jpg",
-      "page": 10,
-      "scraped_at": "2026-12-17T04:54:37.636846"
-    },
-    {
-      "name": "速速上菜！",
+      "name": "LEGO® 侏羅紀世界",
       "current_price": "HKD 31",
-      "original_price": "HKD 125",
+      "original_price": "HKD 312",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000063643",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/5/257eefc6dea7a8d7faf71ef089a23afea43f781e4e58db1cd01380547b59c95b_1785996110.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000022316",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/f/0f8d556547095642a87bf0c638e2eeda78081047656a9ca14ab496ccf7b227b1_1785794780.jpg",
       "page": 10,
-      "scraped_at": "2026-12-17T04:54:37.649852"
+      "scraped_at": "2026-12-17T12:31:53.696835"
     },
     {
       "name": "忍者龜：史林特的命運(Teenage Mutant Ninja Turtles: Splintered Fate)",
@@ -1191,17 +1181,27 @@
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000078907",
       "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/e/c/ec7cc23760b61b6ae4913c47c64e3f088a0f62bc55902d553476ea980735fcc4_1794467479.jpg",
       "page": 10,
-      "scraped_at": "2026-12-17T04:54:37.664762"
+      "scraped_at": "2026-12-17T12:31:53.709641"
     },
     {
-      "name": "欺詐之地",
-      "current_price": "HKD 35",
-      "original_price": "HKD 89",
+      "name": "Mega Man X Legacy Collection 2",
+      "current_price": "HKD 55",
+      "original_price": "HKD 138",
       "discount": "",
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000048847",
-      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/9/095961f94230108ff269e8161808576a19079cf9bb1071ae11d46029bcf1bc74_1785914584.jpg",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000010482",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/7/972ad89183b4415304d8717410c6d294195e5851702bcb27f6ecf09d94e37cd8_1785755838.jpg",
       "page": 10,
-      "scraped_at": "2026-12-17T04:54:37.678312"
+      "scraped_at": "2026-12-17T12:31:53.724928"
+    },
+    {
+      "name": "SAMURAI SHODOWN",
+      "current_price": "HKD 59",
+      "original_price": "HKD 399",
+      "discount": "",
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000023476",
+      "image": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/4/f/4f0309d9dabd67d5e8513786f6dd3dd44b1af70e8449311e523f6cccea6f56b5_1785795643.jpg",
+      "page": 10,
+      "scraped_at": "2026-12-17T12:31:53.738997"
     }
   ]
 }
